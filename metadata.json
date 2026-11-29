@@ -1,0 +1,8 @@
+{
+  "name": "BOGACBT — Sistem Ujian Berbasis Komputer",
+  "description": "Aplikasi Web Computer Based Test (CBT) modern untuk Sekolah dan Madrasah dengan proteksi anti-kecurangan, dukungan rumus matematika LaTeX/KaTeX, manajemen bank soal, dan rekapitulasi nilai otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
